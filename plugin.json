@@ -1,0 +1,17 @@
+{
+  "name": "gro-plg-product-led-growth-loops",
+  "displayName": "Designing Self-Serve Product-Led Growth (PLG) Viral and Content Loops (Thiết kế vòng lặp tăng trưởng tự phục vụ lấy sản phẩm làm trọng tâm (PLG))",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-plg-product-led-growth-loops",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Self-Serve Product-Led Growth (PLG) Viral and Content Loops | Thiết kế vòng lặp tăng trưởng tự phục vụ lấy sản phẩm làm trọng tâm (PLG) - Kiến tạo các vòng lặp Product-Led",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-plg-product-led-growth-loops (Thiết kế vòng lặp tăng trưởng tự phục vụ lấy sản phẩm làm trọng tâm (PLG)) to my current task",
+    "Validate inputs and checklist for gro-plg-product-led-growth-loops"
+  ]
+}
